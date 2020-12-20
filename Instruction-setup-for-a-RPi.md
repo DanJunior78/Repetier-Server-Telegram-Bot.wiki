@@ -36,3 +36,20 @@ cd home/pi/<pathtoyourbot>
 #sleep 10 seconds and start python script of the bot:
 /bin/sleep 10 && /usr/bin/python3 /home/pi/telegrambot/Repetier-Server_Telegram_Bot.py
 
+#edit the .json file adding your personal telegram + repetier settings using nano
+nano  RepetierBot.json
+
+#now try starting your bot for the first time:
+python3 RepetierBot.py
+
+### bot in screen (telebot)
+
+apt-get update && apt-get dist-upgrade -y
+apt-get install screen -y
+/usr/bin/screen -S bot /usr/bin/python3 /path/to/bot/RepetierBot.py
+
+### bot update
+
+rm RepetierBot.py
+wget https://raw.githubusercontent.com/DanJunior78/Repetier-Server-Telegram-Bot/main/RepetierBot.py
+
