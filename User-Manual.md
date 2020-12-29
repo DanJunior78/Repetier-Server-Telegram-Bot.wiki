@@ -1,4 +1,4 @@
-# USER MANUAL: (V1.0.2 - 20.12.2020)
+# USER MANUAL: (V1.0.11 - 29.12.2020)
 
 ## User Interactions:
 
@@ -30,7 +30,17 @@
            3. - "Pic after print":
              
                   Time: Delay time to get a picture after finishing a print.
-                  Webcam selection: Select which webcam should send the picture
+                  Webcam selection: Select which webcam which should send the picture
+
+           4. - "Pic after z height":
+             
+                  z height: z height to get a picture during a print.
+                  Webcam selection: Select which webcam which should send the picture
+
+           5. - "Pic after time":
+             
+                  Time: Delay time to get a picture during a print.
+                  Webcam selection: Select which webcam which should send the picture
 
            
 # Notification Menu:
