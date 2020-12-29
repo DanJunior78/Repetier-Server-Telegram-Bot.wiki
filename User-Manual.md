@@ -1,4 +1,4 @@
-# USER MANUAL: (V1.0.11 - 29.12.2020)
+# USER MANUAL: (V1.0.12 - 29.12.2020)
 
 ## User Interactions:
 
