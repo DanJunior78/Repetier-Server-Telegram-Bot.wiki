@@ -1,5 +1,15 @@
 # USER MANUAL: (V1.1.0 - 21.03.2021)
 
+## Recommended Bot Commands (set in botfather for your bot):
+
+reset - renew messages
+
+debug - open debug information
+
+remove - remove printer from Bot
+
+stats - server statistics
+
 ## User Interactions:
 
 # Printer Menu:
@@ -70,5 +80,11 @@
 
 write inside your bot telegram conversation - /debug - to enter the debug tool. Here you get all available logs listed. With your choice you´ll get all requiered information send to your bot to send it to the developer.
 
+# Special functions "/remove":
 
+selected printers will be removed from your bot. 
+
+# Special functions "/stats":
+
+stats of your bot. You´ll see printer stats and costs for your printers. 
 
