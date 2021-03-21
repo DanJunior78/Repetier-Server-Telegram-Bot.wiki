@@ -1,4 +1,4 @@
-# USER MANUAL: (V1.0.12 - 29.12.2020)
+# USER MANUAL: (V1.1.0 - 21.03.2021)
 
 ## User Interactions:
 
@@ -14,6 +14,24 @@
 ## * Quick Commands (menu point only shown if you have configured a webcam in your repetier server)
 
            send any of your quick commands to your server/printer
+
+## * Printer (menu point only shown if you have the printer switched on)
+
+           Printer in Standby:
+                  Printer Queue: List of sliced printer files to select and start printing
+                  Fan: Start and stop your fans (parameter via buttons and in typed form)
+                  Extruder: Temperature setting of your extruder (parameter via buttons and in typed form)
+                  Heatbed: Temperature setting of your heatbed (parameter via buttons and in typed form)
+                  Chamber: Temperature setting of your chamber (parameter via buttons and in typed form)
+ 
+           Printer printing:
+                  Flow multiplier: Flow setting of your print (parameter via buttons and in typed form)
+                  Speed multiplier: Speed setting of your print (parameter via buttons and in typed form)
+                  Fan: Start and stop your fans (parameter via buttons and in typed form)
+                  Extruder: Temperature setting of your extruder (parameter via buttons and in typed form)
+                  Heatbed: Temperature setting of your heatbed (parameter via buttons and in typed form)
+                  Chamber: Temperature setting of your chamber (parameter via buttons and in typed form)
+                  Cancel: Cancel your actual print
 
 ## * Settings
 
